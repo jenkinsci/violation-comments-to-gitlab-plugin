@@ -2,6 +2,31 @@
 
 Changelog of violation-comments-to-gitlab-plugin.
 
+## 2.62.1 (2026-12-14)
+
+### Bug Fixes
+
+-  revert dependency bump that breaks the bytecode enforcer rule ([edeaf](https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/commit/edeaf625208028a) Tomas Bjerre)  
+
+### Other changes
+
+**Migrate fromfeat: Commons Lang to native Java Platform functionality (#39)**
+
+
+[df78b](https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/commit/df78b7bd8fb52e1) Tim Jacomb *2026-08-07 16:04:05*
+
+**Merge pull request #38 from strangelookingnerd/patch-1**
+
+* Enable Jenkins Security Scan 
+
+[cece5](https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/commit/cece529c8bf429d) Tomas Bjerre *2024-08-09 16:03:08*
+
+**Enable Jenkins Security Scan**
+
+
+[9506b](https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/commit/9506bc08565ff41) strangelookingnerd *2024-08-09 07:05:10*
+
+
 ## 2.62.0 (2024-03-24)
 
 ### Features
