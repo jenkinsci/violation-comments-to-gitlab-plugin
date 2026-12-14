@@ -11,10 +11,10 @@
 		<jenkins.version>2.361.4</jenkins.version>
 		<findbugs.failOnError>false</findbugs.failOnError>
 		<maven.javadoc.skip>true</maven.javadoc.skip>
-		<violations-maven>2.1.0</violations-maven>
-		<violation-comments-lib>1.89.0</violation-comments-lib>
-		<violations-lib>1.157.0</violations-lib>
-		<changelog>2.1.0</changelog>
+		<violations-maven>3.5.1</violations-maven>
+		<violation-comments-lib>2.0.4</violation-comments-lib>
+		<violations-lib>3.0.5</violations-lib>
+		<changelog>2.5.7</changelog>
 		<fmt>2.9</fmt>
 	</properties>
 
