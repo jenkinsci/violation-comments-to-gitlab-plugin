@@ -14,7 +14,7 @@
 		<findbugs.failOnError>false</findbugs.failOnError>
 		<maven.javadoc.skip>true</maven.javadoc.skip>
 		<violations-maven>3.5.1</violations-maven>
-		<violation-comments-lib>1.89.0</violation-comments-lib>
+		<violation-comments-lib>2.0.4</violation-comments-lib>
 		<violations-lib>3.0.5</violations-lib>
 		<changelog>2.5.7</changelog>
 		<fmt>2.9</fmt>
