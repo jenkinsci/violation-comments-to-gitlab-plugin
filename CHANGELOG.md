@@ -2,12 +2,20 @@
 
 Changelog of violation-comments-to-gitlab-plugin.
 
+## 2.62.2 (2026-12-14)
+
+### Other changes
+
+
 ## 2.62.1 (2026-12-14)
 
 ### Bug Fixes
 
 -  revert dependency bump that breaks the bytecode enforcer rule ([edeaf](https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/commit/edeaf625208028a) Tomas Bjerre)  
 
+### Dependency updates
+
+- dependencies ([23512](https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/commit/23512b86be60fe7) Tomas Bjerre)  
 ### Other changes
 
 **Migrate fromfeat: Commons Lang to native Java Platform functionality (#39)**
@@ -166,6 +174,9 @@ Changelog of violation-comments-to-gitlab-plugin.
 
 -  Added test cases and fix for large new files ([63f10](https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/commit/63f10759f917013) Tomas Bjerre)  
 
+### Other changes
+
+
 ## 2.47 (2021-06-16)
 
 ### Features
@@ -229,6 +240,9 @@ Changelog of violation-comments-to-gitlab-plugin.
 
 ## 2.43 (2020-07-05)
 
+### Other changes
+
+
 ## 2.42 (2020-05-20)
 
 ### Other changes
@@ -240,6 +254,9 @@ Changelog of violation-comments-to-gitlab-plugin.
 
 
 ## 2.41 (2020-05-12)
+
+### Other changes
+
 
 ## 2.40 (2020-04-28)
 
