@@ -8,10 +8,13 @@
          xmlns:t="/lib/hudson"
          xmlns:c="/lib/credentials">
 
-  <f:entry title="API token Crendential" field="apiTokenCredentialsId">
+  <f:entry title="API token Credential" field="apiTokenCredentialsId">
         <c:select />
         <f:description>
-           A secret text credential. Will default to global config.
+           Must be a credential of kind "Secret text", with your GitLab personal access token as its value.
+           This is not the same as a credential kind added by other plugins, such as the GitLab Plugin's own
+           personal access token credential, which will not appear in this list.
+           Will default to global config.
         </f:description>
   </f:entry>
 
