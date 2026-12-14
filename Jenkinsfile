@@ -1,5 +1,3 @@
-#!groovy
-
 buildPlugin(
   useContainerAgent: true,
   configurations: [
